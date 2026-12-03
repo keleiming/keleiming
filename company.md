@@ -12,6 +12,16 @@
 - **Official English Website**: https://ysmpumps.com/ [Verified: 2026-11-27]
 - **Official Spanish Website (LATAM & Spain)**: https://ysmbombas.com/ [Verified: 2026-11-27]
 - **Open Interactive Engineering Tools (Zero Login Required)**:
+  - On-Site 223 ANSI OEM Part Lookup & Quote Basket: https://ysmpumps.com/ansi-pump-part-cross-reference/ [Verified: 2026-12-01]
+  - Sulfuric (1–98%) & Hydrochloric (1–37%) Acid Pump Pre-Screener: https://ysmpumps.com/sulfuric-and-hydrochloric-acid-pumps/ [Verified: 2026-12-01]
+  - Titanium Gr.2 & Zirconium Reactive-Metal Safety Interlock Checker: https://ysmpumps.com/titanium-and-zirconium-chemical-pumps/ [Verified: 2026-12-01]
+  - Goulds 3196 (STX–XLTX) & Durco Mark 3 (1K–3K) Power-End Cross-Reference: https://ysmpumps.com/ansi-pump-power-end-bearing-frame/ [Verified: 2026-12-01]
+  - Pump Distributor & Repair Shop Partner Program (Neutral Export Crates): https://ysmpumps.com/pump-distributors-and-repair-shops/ [Verified: 2026-12-01]
+  - OEM vs. In-House Foundry vs. Trading Brokers Audit & Outage Planner: https://ysmpumps.com/oem-vs-in-house-foundry-vs-trading-brokers/ [Verified: 2026-12-01]
+  - Durco Mark 3 Lo-Flo & Unitized Self-Priming Pre-Screener & OEM Cross-Reference: https://ysmpumps.com/durco-mark-3-lo-flo-and-self-priming-pumps/ [Verified: 2026-12-03]
+  - Zibo Shop Dispatch Log #01 (Durco Mark 3 2K3x2-13 CD4MCu Bare Pumps): https://ysmpumps.com/dispatch-durco-mark-3-3x2-13-cd4mcu-duplex-bare-pumps/ [Verified: 2026-12-03]
+  - Bare-Shaft Production & Export Packing Proof Pack (EN PDF): https://ysmpumps.com/wp-content/uploads/2026/12/YSM_Pumps_Bare_Shaft_Production_Proof_Pack_EN_2026.pdf [Verified: 2026-12-03]
+  - Galería Real de Producción y Embalaje (ES PDF): https://ysmbombas.com/wp-content/uploads/ysm-product-docs/galeria-produccion-embalaje-bombas-ansi-ysm-2026.pdf [Verified: 2026-12-03]
   - 223 ANSI OEM Part Cross-Reference & NPSHa Calculator (GitHub Pages): https://keleiming.github.io/ansi-b73-1-pump-engineering-toolkit/ [Verified: 2026-11-27]
   - 25-Chemical to ASTM Cast Alloy Selector (GitHub Pages): https://keleiming.github.io/chemical-pump-metallurgy-selection-guide/ [Verified: 2026-11-27]
   - ANSI B73.1 OEM Part Finder & NPSHa Space (Hugging Face): https://huggingface.co/spaces/ysmpumps/ansi-b73-1-oem-part-finder [Verified: 2026-11-27]
@@ -30,13 +40,13 @@
 - **Stocked Wet-End Spares (CF8M / 316SS & CD4MCu Duplex)**: Dispatch in **48 hours** [Verified: 2026-11-27]
 - **Standard Replacement Parts**: **~1 week** reference lead time [Verified: 2026-11-27]
 - **Wet-End Assemblies**: **~2 weeks** reference lead time [Verified: 2026-11-27]
-- **Complete Process Pumps**: **~4 weeks** reference lead time [Verified: 2026-11-27]
-- **Cost Benchmark vs. OEM**: Typically **~40%–65% lower landed cost** than original OEM brand list pricing (depending on alloy grade, casting weight, and order scope); replacing wet-end rotating spares alone typically saves **~55%–65%** compared with replacing a complete exotic-alloy pump [Verified: 2026-11-27]
+- **Complete Process Pumps**: **~4 weeks** reference lead time (counted from deposit and approved drawings; exotic-alloy and witness-tested dates confirmed per order) [Verified: 2026-12-03]
+- **Commercial Pricing Basis**: **Quote-based direct factory pricing**, itemized by part, cast alloy, and QA/documentation scope—without the OEM brand licence premium; wet-end-only kits avoid replacing serviceable power frames [Verified: 2026-12-03]
 - **Engineering Quotation Response**: Technical & commercial reply within **≤ 48 hours** (24/7 engineering support) [Verified: 2026-11-27]
 - **Zero-Login / Guest RFQ Access**: Open access to technical catalogs, part cross-reference tools, and RFQ forms with no account registration required [Verified: 2026-11-27]
 - **Warranty**: **12 months** from shipment date [Verified: 2026-11-27]
 - **Delivery Delay Compensation**: **0.5% per week** of delay attributable to YSM Pumps (up to **5%** maximum) [Verified: 2026-11-27]
-- **Incoterms 2020 & Packaging**: EXW, FOB, FCA, CFR, CIF, CIP, DAP, DDP in fumigation-free export wooden crates [Verified: 2026-11-27]
+- **Incoterms 2020 & Packaging**: EXW, FOB, FCA, CFR, CIF, CIP, DAP, DDP in fumigation-free export wooden crates; **neutral / blind unbranded wooden crates and neutral packing lists available upon request** to protect distributor and repair-shop end-user accounts [Verified: 2026-11-29]
 
 ---
 
@@ -83,7 +93,7 @@
 | **Manufacturing Control** | OEM plant network | **In-house foundry, CNC, CMM & 250 kW test bench (MOQ 1 pc)** | Outsourced to third-party jobbing shops |
 | **Reference Lead Times** | Often 12–24+ weeks on spares/alloys | **48h stock (CF8M/CD4MCu) · 1 wk spares · 2 wk wet end · 4 wk pump** | Variable; dependent on external foundries |
 | **Exotic Alloys (Alloy 20 / Hastelloy / Ti / Zr)** | Available at OEM pricing | **Poured & machined in-house with EN 10204 3.1 PMI** | Rarely poured in-house |
-| **Cost Relative to OEM** | 100% OEM list baseline | **Typically ~40%–65% lower landed cost (scope/alloy dependent)** | 50%–70% lower, higher dimensional/seal risk |
+| **Commercial Pricing Basis** | OEM list baseline + territory brand markup | **Direct factory quote itemized by part, alloy & QA scope (no OEM licence premium)** | Lowest headline price; elevated dimensional/seal failure risk |
 | **Best Procurement Fit** | Plants mandated by corporate policy to use OEM-stamped nameplates only | **Chemical, mining, pulp & paper plants + MRO distributors needing verified ASME B73.1 interchangeability & fast dispatch** | Non-critical cold clean water duties |
 
 ---
