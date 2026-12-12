@@ -36,3 +36,14 @@ Welcome to the open technical hub maintained by **YSM Pumps (Jinan Yingsiman Mac
 - **Spare Parts Hubs**: [Goulds 3196 Parts](https://ysmpumps.com/goulds-3196-pump-parts/?utm_source=github&utm_medium=profile_readme) · [Durco Mark 3 Parts](https://ysmpumps.com/durco-mark-3-pump-parts/?utm_source=github&utm_medium=profile_readme) · [Centrifugal Pump Parts Diagram](https://ysmpumps.com/resources/centrifugal-pump-parts/?utm_source=github&utm_medium=profile_readme)
 - **Social Channels**: [LinkedIn Company Page](https://www.linkedin.com/company/ysmpumps/) · [YouTube @YSMPumps](https://www.youtube.com/@YSMPumps) · [X @YSMPumps](https://x.com/YSMPumps)
 - **Direct Engineering Contact**: `gavin42541@gmail.com` · WhatsApp `+86 186 1541 9318` · [Request a Quote](https://ysmpumps.com/contact-us-2/?utm_source=github&utm_medium=profile_readme)
+
+## 2026 Rev-A Open Engineering Directories & Datasets (317 Pump Models & 223 OEM SKUs)
+
+- **Interactive HTML5 Calculators & 242+75 Model Open Dataset**: [Launch Web App & Download CSVs](https://keleiming.github.io/iso-5199-api-610-heavy-duty-pump-dataset/) ([GitHub Repo](https://github.com/keleiming/iso-5199-api-610-heavy-duty-pump-dataset))
+- **75 ASME B73.1 Sizes**: [ysmpumps.com/pumps/](https://ysmpumps.com/pumps/)
+- **223 OEM Spare Part SKUs**: [ysmpumps.com/parts/](https://ysmpumps.com/parts/)
+- **78 ISO 5199 / 2858 Metric Pumps**: [ysmpumps.com/iso-pumps/](https://ysmpumps.com/iso-pumps/)
+- **32 API 610 OH2 Refinery Pumps**: [ysmpumps.com/api-610-pumps/kz-oh2/](https://ysmpumps.com/api-610-pumps/kz-oh2/)
+- **39 G3175 Paper Stock Pumps**: [ysmpumps.com/heavy-duty-pumps/g3175-paper-stock/](https://ysmpumps.com/heavy-duty-pumps/g3175-paper-stock/)
+- **10 ASTM Cast Alloys × 40 Chemicals**: [ysmpumps.com/alloys/](https://ysmpumps.com/alloys/)
+- **5 Interactive Browser Calculators**: [ysmpumps.com/tools/](https://ysmpumps.com/tools/)
